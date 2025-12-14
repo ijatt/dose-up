@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644233077974",
+    "project_id": "dose-up-b66c9",
+    "storage_bucket": "dose-up-b66c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644233077974:android:8caf0d2d254c2ec7bc5577",
+        "android_client_info": {
+          "package_name": "com.example.dose_up"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb72qrT0R4JValVFf8ONRGrxAF4YeVc-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
